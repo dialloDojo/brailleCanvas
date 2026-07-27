@@ -97,12 +97,17 @@ the escapes are never generated at all.
 
 Not an image renderer, not per-dot color, not animation. It is a 1-bit plotter.
 
+## Install
+
+```bash
+npm install github:dialloDojo/brailleCanvas
+```
+
+Or just copy `braille-canvas.js` into your project. It is one file and it
+imports nothing.
+
 ## Where it came from
 
 Extracted from [fibLabs](https://github.com/dialloDojo/fibLabs), where it drew
 the golden spiral and the log-scale convergence plot. It has nothing to do with
 Fibonacci, which is why it lives here instead.
-
-fibLabs keeps a vendored copy of `braille-canvas.js` so that it stays runnable
-with no install step. This repo is the canonical source. If you change the
-library here, copy it across.
