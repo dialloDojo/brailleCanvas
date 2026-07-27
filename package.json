@@ -1,0 +1,32 @@
+{
+  "name": "braille-canvas",
+  "version": "1.0.0",
+  "description": "A drawing surface for the terminal at 8x the resolution the terminal gives you. Zero dependencies.",
+  "main": "braille-canvas.js",
+  "files": [
+    "braille-canvas.js",
+    "demo.js",
+    "README.md"
+  ],
+  "scripts": {
+    "demo": "node demo.js"
+  },
+  "keywords": [
+    "braille",
+    "terminal",
+    "plot",
+    "chart",
+    "cli",
+    "ansi",
+    "unicode"
+  ],
+  "author": "Abdoulaye Diallo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dialloDojo/brailleCanvas.git"
+  },
+  "engines": {
+    "node": ">=12"
+  }
+}
